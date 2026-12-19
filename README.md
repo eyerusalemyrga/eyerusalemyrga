@@ -1,16 +1,24 @@
 ## Hi there 👋
 
-<!--
-**eyerusalemyrga/eyerusalemyrga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi there, I'm Eyerusalem 👋
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a developer and open-source enthusiast currently participating in MLH Global Hack Week: Open Source Week, building projects with cloud dev environments, AI coding agents, and real-time time-series databases.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 What I'm Working On
+
+• 🔭 Building real-time financial data pipelines with Python, TimescaleDB / Tiger Cloud, and Grafana
+• 🌱 Exploring cloud development workflows with GitHub Codespaces, GitHub Copilot, and MCP servers
+• 🤝 Contributing to open-source repositories during Major League Hacking (MLH) Global Hack Week
+
+🛠️ Tech Stack & Tools
+
+• Languages: Python, SQL, HTML/CSS, JavaScript
+• Databases & Analytics: PostgreSQL, TimescaleDB, Grafana
+• DevOps & Tools: Git, GitHub Actions, GitHub Codespaces, Linux, VS Code
+
+📫 Connect With Me
+
+• GitHub: @eyerusalemyrga
+• Open to: Open-source collaboration, hackathon projects, and software engineering opportunities
+
+
